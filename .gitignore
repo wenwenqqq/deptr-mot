@@ -1,0 +1,17 @@
+output/
+weight/
+*.pyc
+wandb/
+*.pth
+*.onnx
+visual/
+./SAM2/checkpoints
+./VideoDepthAnything/video_depth_anything_vits.pth
+*.log
+*.pth
+*.pt
+*.png
+*.jpg
+visual_out/
+mask/
+YOLOX_outputs/
